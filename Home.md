@@ -11,4 +11,14 @@ Angular 10
 SqlLite
 EntityFramework
 
- 
+ Application Home -- 
+
+![Home Screen](https://github.com/sshubhe/SalesApplication/blob/main/home.png)
+
+User Provided Input -- 
+
+![Input](https://github.com/sshubhe/SalesApplication/blob/main/Selection.png)
+
+Display Of Data in Tabular Format -- 
+
+![Data Display](https://github.com/sshubhe/SalesApplication/blob/main/Result.png)
