@@ -22,3 +22,8 @@ User Provided Input --
 Display Of Data in Tabular Format -- 
 
 ![Data Display](https://github.com/sshubhe/SalesApplication/blob/main/Result.png)
+
+
+Things completed - Rest calls to fetch the sales data, Display of Data in Dynamic column and row format, User form selection
+
+Things left to do - Unit Test cases, Testing with more data, Scalability designing
